@@ -41,6 +41,15 @@ const Body = () => {
             </div>
             <div className="restaurant-container">
                 <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
+                <RestaurantCard />
             </div>
         </div>
     );
@@ -48,7 +57,7 @@ const Body = () => {
 
 const RestaurantCard = () => {
         return(
-                <div className="restaurant-card">
+                <div className="restaurant-card" style={{backgroundColor: "#f0f0f0", padding: "10px", borderRadius: "5px"}}>
                     <img className="restaurant-img" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/18/f8244b2c-80d1-464a-83ae-903640c184d5_32399.JPG" alt="Restaurant" />
                     <h3>Test Name</h3>
                     <p>Restaurant Description</p>
